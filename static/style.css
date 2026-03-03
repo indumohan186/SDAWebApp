@@ -1,0 +1,11 @@
+body {
+    /*background-image: url("../images/background.jpg");*/
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: white;
+}
+
+table {
+    background-color: rgba(0, 0, 0, 0.7);
+}
